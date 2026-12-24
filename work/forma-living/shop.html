@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1ec">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/forma-mark.svg" type="image/svg+xml">
+  <meta name="description" content="Explore the Forma Living furniture and home objects collection.">
+  <title>Shop the collection — Forma Living</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Forma Living">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Shop the collection — Forma Living">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1200&amp;q=85">
+  <meta property="og:image:alt" content="Warm, considered interior by Forma Living">
+  <meta property="og:description" content="Explore the Forma Living furniture and home objects collection.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="top" data-page="shop">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="announcement">Thoughtful pieces, made to stay <span aria-hidden="true">✳</span> Complimentary delivery over $250</div>
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Forma Living home">FORMA<span>living</span></a>
+    <button class="menu-toggle icon-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav" data-menu-toggle><span></span><span></span></button>
+    <nav id="site-nav" class="main-nav" aria-label="Main navigation" data-nav><a class="nav-link active" aria-current="page" href="shop.html">Catalog</a><a class="nav-link" href="about.html">Our approach</a><a class="nav-link" href="journal.html">Journal</a><a class="nav-link" href="contact.html">Contact</a></nav>
+    <div class="header-actions">
+      <button class="icon-button search-trigger" type="button" aria-label="Search products" data-open-search><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 4.3 4.3"></path></svg></button>
+      <a class="icon-button favorite-link" href="shop.html?view=favorites" aria-label="View saved items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 8.7c0 5.2-8.4 10.2-8.4 10.2S3.6 13.9 3.6 8.7a4.4 4.4 0 0 1 8.4-1.8 4.4 4.4 0 0 1 8.4 1.8Z"></path></svg><span class="count-badge favorite-count" data-favorite-count>0</span></a>
+      <button class="icon-button bag-button" type="button" aria-label="Open shopping bag" data-open-cart><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg><span class="count-badge cart-count" data-cart-count>0</span></button>
+    </div>
+  </header>
+  <main id="main-content" class="shop-main wrap">
+    <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span>Catalog</span></div>
+    <section class="shop-intro"><div><p class="eyebrow">The Forma collection</p><h1>Find your <em>form.</em></h1></div><p>Useful things with a little soul. Explore furniture, lighting, and the small details that make a space feel like yours.</p></section>
+    <section class="shop-controls" aria-label="Product filters">
+      <div class="category-filters" role="group" aria-label="Filter by category" data-category-filters></div>
+      <div class="sort-control"><span data-results-count>0 pieces</span><label class="sr-only" for="sort-products">Sort products</label><select id="sort-products" data-sort-products><option value="featured">Sort: Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="name">Name: A to Z</option></select></div>
+    </section>
+    <div class="product-grid shop-grid" data-shop-products aria-live="polite"></div>
+  </main>
+  <footer class="site-footer"><div class="footer-main wrap"><div><a class="wordmark footer-wordmark" href="index.html">FORMA<span>living</span></a><p>Objects for slower days.</p></div><div class="footer-links"><a href="shop.html">Catalog</a><a href="about.html">Our approach</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div><p class="footer-social">Made with care<br>somewhere in Europe <span>✳</span></p></div><div class="footer-bottom wrap"><span>© 2026 Forma Living — concept store</span><span>Independent design, everyday ease.</span><a href="#top">Back to top ↑</a></div></footer>
+  <dialog class="search-dialog" data-search-dialog aria-labelledby="search-title"><div class="dialog-top"><p class="eyebrow" id="search-title">Find something good</p><button class="icon-button close-button" type="button" aria-label="Close search" data-close-search>×</button></div><label class="sr-only" for="site-search">Search the collection</label><input id="site-search" class="search-input" type="search" placeholder="Try ‘chair’ or ‘ceramics’" autocomplete="off" data-search-input><div class="search-results" data-search-results><p class="muted">A few favorites to start with</p></div></dialog>
+  <div class="cart-backdrop" data-cart-backdrop hidden></div><aside class="cart-drawer" id="cart-dialog" data-cart-dialog role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden><div class="cart-head"><div><p class="eyebrow">Your selection</p><h2 id="cart-title">Shopping bag <span data-cart-heading-count>(0)</span></h2></div><button class="icon-button close-button" type="button" aria-label="Close shopping bag" data-close-cart>×</button></div><div class="cart-body" data-cart-items></div><div class="cart-foot" data-cart-footer></div></aside>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
